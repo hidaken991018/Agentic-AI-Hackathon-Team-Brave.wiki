@@ -1,6 +1,6 @@
 # 【AIエージェント】利用サービス調査
 
-## 利用可能なAIサービス
+## 1つは選択必要なAIサービス
 [第4回 Agentic AI Hackathon with Google Cloud > ルール](https://zenn.dev/hackathons/google-cloud-japan-ai-hackathon-vol4?tab=rule)
 > - Vertex AI ※AIモデルのトレーニング、デプロイ、管理を行うための統合プラットフォーム。AutoML、Vector Search、Explainable AIなどの機能を含みます。
 > - Gemini API ※最先端のマルチモーダルAIモデル。Vertex AI経由での利用を推奨しますが、直接利用することも可能です。
