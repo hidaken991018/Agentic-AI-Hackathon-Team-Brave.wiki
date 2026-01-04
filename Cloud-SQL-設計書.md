@@ -61,6 +61,7 @@ erDiagram
 | firebase_uid | VARCHAR(128) | UNIQUE, NOT NULL | Firebase Auth の UID |
 | email | VARCHAR(255) | UNIQUE, NOT NULL | メールアドレス（ログイン・メール配信用） |
 | display_name | VARCHAR(100) | NULL | 表示名（任意） |
+| registered_at| TIMESTAMPTZ | NULL | ユーザ正規登録日時 |
 | created_at | TIMESTAMPTZ | NOT NULL, DEFAULT NOW() | 登録日時 |
 | updated_at | TIMESTAMPTZ | NOT NULL, DEFAULT NOW() | 更新日時（トリガーで自動更新） |
 
