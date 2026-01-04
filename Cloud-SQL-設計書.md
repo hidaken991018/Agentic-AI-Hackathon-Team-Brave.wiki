@@ -34,6 +34,7 @@ erDiagram
         varchar(128) firebase_uid UK "NOT NULL"
         varchar(255) email UK "NOT NULL"
         varchar(100) display_name "NULL"
+        timestamptz registered_at "NULL"
         timestamptz created_at "NOT NULL DEFAULT NOW()"
         timestamptz updated_at "NOT NULL DEFAULT NOW()"
     }
